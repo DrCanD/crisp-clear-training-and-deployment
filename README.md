@@ -1,8 +1,10 @@
 # CRISP and CLEAR: training and deployment
 
-Code and numerical evidence for the manuscript **Bridging mean-field training and sampled inference in spiking networks**.
+This repository contains the CRISP and CLEAR implementation and the numerical evidence for **Bridging mean-field training and sampled inference in spiking networks**.
 
-**All archived versions:** [10.5281/zenodo.23239552](https://doi.org/10.5281/zenodo.23239552)
+**Training changes where spike sampling disrupts decisions.** The [sampling-site analysis](sampling_sites/README.md) provides paired results, checks for nine experiments and sources for the five main and six supplementary figures. Run `python sampling_sites/analyze.py` with NumPy and pandas from a source checkout. The historical Zenodo records predate this extension.
+
+**CRISP and CLEAR archive:** [10.5281/zenodo.23239552](https://doi.org/10.5281/zenodo.23239552)
 
 
 CRISP means *continuous-time reset-free independent-sampling perceptron*. CLEAR means *closed-form local eligibility and adjoint rule*. The experiments connect mean-field training to sampled inference, statistical decisions, and measured FPGA decision cost. They also compare training rules, sampling locations, time-step transfer, local learning, and runtime implementations.
