@@ -1,0 +1,54 @@
+{
+  "dvs": {
+    "source_sha256": [
+      "d8982e1dbe49365c69b4a21c5de79ad7261e581714d3065e5cfd440d48d150c2",
+      "bfbce0e1d850fe23a3ea6e6d534e1984e5c7d9112d1c2ea85a7517353ac9ba52"
+    ],
+    "users": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        20,
+        21,
+        22,
+        23
+      ]
+    ],
+    "recording_id_overlap": null
+  },
+  "shd": {
+    "source_sha256": [
+      "2bddb4bd46732f09982b7d1631b7c29c19853c73d3d240e3eb32bba909bdd6c1",
+      "2bddb4bd46732f09982b7d1631b7c29c19853c73d3d240e3eb32bba909bdd6c1"
+    ],
+    "users": [],
+    "recording_id_overlap": 0
+  },
+  "ssc": {
+    "source_sha256": [
+      "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+      "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210"
+    ],
+    "users": [],
+    "recording_id_overlap": null
+  }
+}

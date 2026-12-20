@@ -1,0 +1,72 @@
+{
+  "lean": "4.19.0",
+  "warnings_as_errors": true,
+  "sha256": {
+    "VariableScan.lean": "e1cb9f18d6993c4cd1ad63fe85119ac8d0feaa854ee83ccfb3d9f8fa03eb4580",
+    "ScheduleReal.lean": "ae60dd5479e88e63879ce8d71a22f831203e89e7e168eed00fc6d9e10c433689",
+    "mathlib lake-manifest.json": "5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752"
+  },
+  "theorems": {
+    "VariableScan.scheduled_value": [],
+    "VariableScan.scheduled_input_count": [],
+    "VariableScan.scheduled_carry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "VariableScan.scheduled_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "VariableScan.scheduled_block": [
+      "propext",
+      "Quot.sound"
+    ],
+    "VariableScan.scan_all_variables": [
+      "propext",
+      "Quot.sound"
+    ],
+    "VariableScan.scheduled_affine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "VariableScan.scheduled_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ScheduleReal.retention_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScheduleReal.response_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScheduleReal.timed_freeze": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScheduleReal.track_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScheduleReal.curve_origin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScheduleReal.scheduled_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScheduleReal.scheduled_derivative_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

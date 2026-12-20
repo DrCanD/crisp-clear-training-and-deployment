@@ -1,0 +1,38 @@
+{
+  "reference": {
+    "activity": {
+      "B": "8",
+      "C": "1600",
+      "H": "64",
+      "K": "8",
+      "T": "1600",
+      "batch_sha": "955dbbdbda38dd2d673c6dbe7cc6400ce3fd34a237564bef0b00d69f188024ce",
+      "depth": "2",
+      "seed": "51001",
+      "weights_sha": "0971139e680e90f46602543ac638d30093c8881df9b63f6996fa2f30bbd06b5f"
+    },
+    "shd": {
+      "B": "128",
+      "C": "100",
+      "H": "256",
+      "K": "8",
+      "T": "100",
+      "batch_sha": "a640804c0c535302458789509b4f2f1a6b3f01f2854058bcf3e4fd5807023311",
+      "depth": "4",
+      "seed": "51001",
+      "weights_sha": "742fc673a082de07a1a6f7e9aa46e61f10ba7ac1e422fbdbab8f25ab739c2aa4"
+    }
+  },
+  "sources": {
+    "D35": {
+      "archive_sha256": "13ab58fe73a870354562151024fcb230c5621c9aa558d42b4a276fa66f8f5933",
+      "table": "results/d35_updates.csv",
+      "table_sha256": "ed33e839faa7aeba5d8f2a1b09513dc83c296c3681f92fb963e5e6a27bee56d0"
+    },
+    "D38": {
+      "archive_sha256": "58c51216f1a6435060f658812a10d8f95e60c9b587b5853658a57d643a8d3051",
+      "table": "results/d38_fixed.csv",
+      "table_sha256": "a1af839dc19387bb26c33a23975f4ce9d3c8f9092246fe1a79ead68507debc82"
+    }
+  }
+}

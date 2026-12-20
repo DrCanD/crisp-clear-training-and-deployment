@@ -1,0 +1,9 @@
+{
+ "verified_recoveries": 75,
+ "stored_aliases": 15,
+ "architecture_by_seed_tests": 90,
+ "movement_scores": 90,
+ "changed_protected_decisions": 0,
+ "protocol1": "03975900b0eee15f8b2479507481f37e63dd3bd6b84df20eac259cbeea15ead4",
+ "protocol2": "e57804cb5e48713790c133e5a0f5ec3ac8ad4f8ef263d93721993817ee937e6f"
+}

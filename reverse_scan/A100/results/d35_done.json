@@ -1,0 +1,66 @@
+{
+ "cases": [
+  [
+   "shd",
+   100,
+   8
+  ],
+  [
+   "ssc",
+   100,
+   8
+  ],
+  [
+   "activity",
+   100,
+   8
+  ],
+  [
+   "activity",
+   400,
+   8
+  ],
+  [
+   "activity",
+   1600,
+   8
+  ],
+  [
+   "activity",
+   1600,
+   1
+  ],
+  [
+   "activity",
+   1600,
+   2
+  ],
+  [
+   "activity",
+   1600,
+   4
+  ],
+  [
+   "activity",
+   1600,
+   16
+  ]
+ ],
+ "methods": [
+  "remat",
+  "two",
+  "one",
+  "conv1d",
+  "fft"
+ ],
+ "seed": 51001,
+ "tolerance": 0.0001,
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "cudnn": 92900,
+ "sha256": "59f31ff298643cc18b433de67638ccd656c897c199077c320ff140babcad449d",
+ "updates": 99,
+ "groups": 2970,
+ "seconds": 60.05109778200131
+}

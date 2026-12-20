@@ -1,0 +1,13 @@
+{
+  "status": "partial",
+  "fixed_rows": 130,
+  "capacity_rows": 38,
+  "attempts": 868,
+  "timing_groups": 4420,
+  "expected_searches": 60,
+  "errors": 22,
+  "worker_codes": {
+    "fixed": 0,
+    "capacity": 0
+  }
+}

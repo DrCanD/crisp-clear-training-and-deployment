@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "smoke": false,
+  "device": "NVIDIA A100-SXM4-40GB",
+  "backend": "gpu",
+  "python": "3.13.18",
+  "jax": "0.11.1",
+  "jaxlib": "0.11.1",
+  "numpy": "2.4.6",
+  "seed": 37,
+  "sha256": "8509582c1e4b20d7230e421c7efe04d82998d846b740bb3afd73d2c5e6ad56f7",
+  "shapes_TCBHK": [
+    [
+      100,
+      25,
+      128,
+      256,
+      8
+    ],
+    [
+      100,
+      100,
+      128,
+      256,
+      8
+    ],
+    [
+      100,
+      25,
+      8,
+      64,
+      8
+    ],
+    [
+      100,
+      100,
+      8,
+      64,
+      8
+    ],
+    [
+      400,
+      25,
+      8,
+      64,
+      8
+    ],
+    [
+      400,
+      400,
+      8,
+      64,
+      8
+    ],
+    [
+      1600,
+      25,
+      8,
+      64,
+      8
+    ],
+    [
+      1600,
+      1600,
+      8,
+      64,
+      8
+    ]
+  ],
+  "methods": [
+    "ad",
+    "hand",
+    "jvp",
+    "jvp_step"
+  ],
+  "warmups_per_method": 4,
+  "measurements_per_method": 24,
+  "preallocate": "false",
+  "design": "FP32 synthetic value+gradient. q, g fixed, h0 nonzero, first mixing column zero. Every arm uses the same forward recurrence and block layout. One synchronized call per measurement, excluding compilation and transfers.",
+  "memory": "Static JAX executable buffer estimates, not measured per-method peaks. Total = inputs + outputs + temporary - alias. Allocator peak is process-wide.",
+  "tolerance": 0.0001,
+  "cases": 32,
+  "timings": 768,
+  "max_joint_error": 8.71098264336939e-07,
+  "process_allocator_peak_B": 437272576
+}
