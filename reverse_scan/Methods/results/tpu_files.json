@@ -1,0 +1,14 @@
+{
+  "dvs": {
+    "bytes": 1978625,
+    "sha256": "df06d391205461878b7181cd2bc07464447ce10ddda940dec7ca4e6e4dc0d276"
+  },
+  "shd": {
+    "bytes": 29367732,
+    "sha256": "3e3bfedce766582eedd8c5685e5ed9ba3c978128115210f6576b4737f3ef2432"
+  },
+  "ssc": {
+    "bytes": 352349175,
+    "sha256": "b05497384cdccc83629e6976a0ada9f63c44b5deea7cb553c2d98718ea2bb25a"
+  }
+}

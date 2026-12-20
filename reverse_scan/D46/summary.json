@@ -1,0 +1,130 @@
+{
+  "dataset": "SHD official test rows 0..31 in file order",
+  "source_sha256": "47d8621a092cb483bea9448a93c0a3375a6726d370045090c2f7a77f70f95df3",
+  "protocol_sha256": "eb22fa346cc898bd7ef69e7f74bad5e1a07f31019139500f5135972eb2c0001a",
+  "h5py_extraction": "3.11.0",
+  "python": "3.12.3",
+  "numpy": "2.4.4",
+  "torch": "2.7.1+cu118",
+  "seed": 46001,
+  "eta": 0.01,
+  "records": 32,
+  "implementations": 4,
+  "updates": 128,
+  "gradient_tensors": 1536,
+  "original_events": 266295,
+  "original_steps": 86294,
+  "trainable_scalars": 51860,
+  "max_error": {
+    "loss_abs": 8.881784197001252e-16,
+    "gradient_rel": 1.7766469695388042e-15,
+    "increment_rel": 1.337994505985041e-14,
+    "updated_rel": 1.4219392238160353e-17,
+    "gradient_tensor_max_abs": 8.881784197001252e-15,
+    "gradient_tensor_rel_l2": 5.0513255532680646e-15,
+    "increment_tensor_max_abs": 8.881784197001252e-16,
+    "increment_tensor_rel_l2": 1.8641833721129423e-12,
+    "updated_tensor_max_abs": 8.881784197001252e-16,
+    "updated_tensor_rel_l2": 7.035554477963033e-16
+  },
+  "description": {
+    "T": {
+      "minimum": 1164.0,
+      "q25": 2084.0,
+      "median": 2840.0,
+      "q75": 3279.5,
+      "maximum": 3779.0
+    },
+    "events": {
+      "minimum": 4398.0,
+      "q25": 6901.25,
+      "median": 8572.5,
+      "q75": 9917.25,
+      "maximum": 11273.0
+    },
+    "C": {
+      "minimum": 65.0,
+      "q25": 87.75,
+      "median": 101.5,
+      "q75": 109.25,
+      "maximum": 122.0
+    },
+    "blocks": {
+      "minimum": 18.0,
+      "q25": 24.0,
+      "median": 28.0,
+      "q75": 29.25,
+      "maximum": 32.0
+    },
+    "one_reverse_KiB": {
+      "minimum": 27.5,
+      "q25": 27.5,
+      "median": 27.5,
+      "q75": 27.5,
+      "maximum": 27.5
+    },
+    "two_reverse_KiB": {
+      "minimum": 160.5,
+      "q25": 206.5,
+      "median": 237.0,
+      "q75": 252.75,
+      "maximum": 269.5
+    },
+    "saved_KiB": {
+      "minimum": 133.0,
+      "q25": 179.0,
+      "median": 209.5,
+      "q75": 225.25,
+      "maximum": 242.0
+    },
+    "reverse_reduction_pct": {
+      "minimum": 82.86604361370716,
+      "q25": 86.68280871670702,
+      "median": 88.39657282741737,
+      "q75": 89.11965161013143,
+      "maximum": 89.79591836734694
+    },
+    "ram_one_KiB": {
+      "minimum": 2061.4296875,
+      "q25": 2998.6796875,
+      "median": 3758.298828125,
+      "q75": 4207.3115234375,
+      "maximum": 4717.08203125
+    },
+    "ram_two_KiB": {
+      "minimum": 2194.4296875,
+      "q25": 3177.6796875,
+      "median": 3967.798828125,
+      "q75": 4432.5615234375,
+      "maximum": 4959.08203125
+    },
+    "ram_reduction_pct": {
+      "minimum": 4.879935408912783,
+      "q25": 5.082811073298305,
+      "median": 5.280002347105755,
+      "q75": 5.6330691845149765,
+      "maximum": 6.0608002506346015
+    },
+    "file_one_KiB": {
+      "minimum": 895.15234375,
+      "q25": 910.87939453125,
+      "median": 919.0361328125,
+      "q75": 929.39208984375,
+      "maximum": 938.08203125
+    },
+    "file_two_KiB": {
+      "minimum": 1030.4296875,
+      "q25": 1094.20263671875,
+      "median": 1127.798828125,
+      "q75": 1153.89208984375,
+      "maximum": 1180.08203125
+    },
+    "file_reduction_pct": {
+      "minimum": 12.907236817165169,
+      "q25": 16.453583347301215,
+      "median": 18.570906735074118,
+      "q75": 19.53493659270614,
+      "maximum": 20.50704896706731
+    }
+  }
+}

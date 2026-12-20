@@ -1,0 +1,78 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "device_total_MiB": 81152.75,
+  "initial_free_MiB": 80648.8125,
+  "reserve_MiB": 6493,
+  "cap_MiB": 74155,
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "K": [
+    1,
+    4,
+    8,
+    16,
+    32
+  ],
+  "methods": [
+    "bptt",
+    "remat",
+    "two",
+    "one",
+    "fft"
+  ],
+  "specification": {
+    "shd": [
+      100,
+      256,
+      4,
+      128,
+      [
+        10,
+        25,
+        100
+      ],
+      32
+    ],
+    "activity": [
+      1600,
+      64,
+      2,
+      8,
+      [
+        100,
+        400,
+        1600
+      ],
+      2
+    ]
+  },
+  "seed": 51001,
+  "tolerance": 0.0001,
+  "warm": 3,
+  "calibration": 5,
+  "evaluation": 26,
+  "confirmation": 5,
+  "sha256": {
+    "core.py": "174e83696843beb963612ba05552276aaab05c96884ec465d63a7d8a4127e2b8",
+    "crisp.py": "eb5597f8b9077d54c9545a834b0bef6eb69460cea593a2bb1630caaf2296ca95",
+    "d35.py": "59f31ff298643cc18b433de67638ccd656c897c199077c320ff140babcad449d",
+    "d38.py": "7a91b9b67a12cbb5be7c17ec83646b26662dc779a454fd048c7ef1ee80b56757",
+    "data38.py": "2935909f8e837b99fb63ad283b48c15caf811795d2594d79e67c9452f2f0b599",
+    "kernels.py": "91b554ec721d4e6d0253ab4d634a043fb452cc54fba9ef08c9c6bd76793ff065",
+    "lif.py": "697ff45a99f4f94c39491b06d1d4d67755aaf3a6e446b9826af125233ae24d06",
+    "lif34.py": "f20e30b39c9c53de9e06e01d9bbb00f3d6a1443a981f4850c920b3d0198e6f86",
+    "run38.py": "eaf9f350bf9c63250b7df408baa5aba364a82f828fd6832dbe048c1df5fdb312",
+    "shared.py": "27095b5ee035069f45f206b3e6b72c44f1a878bee98fa520076295bdce444752",
+    "train.py": "8e329ea00395d78a159f91ba7c1c8c21629143eb6aa5cac9e4c9cd8f68b3f2d8",
+    "data/shd.npz": "2af293a04a9d468c0d2b58875d95777694740bc53f75b88171e809f0f8fe83c2",
+    "data/activity1600.npz": "d4880f7ad07a7309b9ccfc9bc75634cf05632d1bc9840ddc3c47a34ebd4987b1"
+  },
+  "precision": "FP32, TF32 off",
+  "step": "Eager, reset before each complete AdamW update",
+  "inputs": "Training order, cyclic after last example. Same input and mask seed at matched B.",
+  "allocator": "Per-process PyTorch reserved limit. Measured peak allocated and reserved separately.",
+  "selection": "Primary lowest calibration peak, tie lowest median calibration ms. Extra fastest C when different.",
+  "search": "Double batch then bisect to max(5 percent of lower batch, quantum)."
+}

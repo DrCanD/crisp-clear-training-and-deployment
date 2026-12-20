@@ -1,0 +1,6 @@
+{
+  "validation_predictions_checked": 391680,
+  "test_predictions_checked": 45280,
+  "model_checksums": 20,
+  "scope": "Archived full-run verification counts. Record predictions, labels and model files are excluded here."
+}

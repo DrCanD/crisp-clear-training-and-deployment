@@ -1,0 +1,11 @@
+# D09 ortak saat: ön kayıt
+
+12 Aralık 2026. Önceki D6 sonuçlarından bağımsız ek kontrol; eski dosyalar değiştirilmez. Sonuçlar görüldükten sonra tasarlanmış bir kontroldür, önceki D6 için ön kayıt değildir. Gerçek veri ve kaynak hashleriyle doğrulanacak; sahte veriler yalnız yazılım testidir.
+
+SHD ve SSC, tohum 51001–51005, 24 epoch; bptt, remat, two, one, lif, psn, pspike. D6 bölmesi, mimari, hiperparametreler, kalibrasyon, eşikler SHD %85/%90 ve SSC %50/%70. Üç ardışık doğrulama başarısının üçüncü bitiş zamanı; son üçte korunma, sansür ve arıza ayrı. Her kol ayrı süreç, tohumla döndürülen önceden belirli sıra. Her görevde tek GPU türü, GPU diğer zamanlı işlerden ayrılmış olmalı; GPU, sürücü, bağımlılık, veri ve kod kimlikleri kaydedilir.
+
+Monoton gerçek duvar saati, CUDA eşzamanlamasından sonra hazır veriden model ve optimizer kurulumu öncesinde başlar; derleme, ısınma, durum geri yükleme, güncellemeler, veri besleme ve süreç içi giderlerle her doğrulamanın ve ilgili kalibrasyon/aktarımın bitimine kadar olan toplam alınır. Her epoch bitişi GPU senkronize edilerek okunur. Kurulum öncesi bağlam ve ilk veri hazırlığı dışarıda. Ara kayıtlar sonraki epoch sürelerine girebilir, her kol için kapsam açıklanır. İkinci başlangıç ilk esas eğitim güncellemesi öncesinde senkronize edilir ve ayrıca raporlanır; bir API bunu güvenilir biçimde belirlemiyorsa NA gösterilir. Bu ikinci süre derlemenin tamamını hariç tuttuğu kanıtlanmadıkça derleme hariç süre diye adlandırılmaz. Saf derleme hariç zaman ayrı ölçülmemişse NA; farktan uydurulmaz.
+
+İlk gerçek pilot SHD/51001, yedi kol, eksiksiz 24 epoch. Aynı kod ve protokolle tamamlanırsa ana çalışmaya dahil; başarısız/eksik pilot dahil edilmez. Pilot ölçülen süreleri, ortam ve hazırlık/planlama payı ayrı sunulur; kalan iş tahmini bu gerçek kayıttan güncellenir. 45 dakikadan uzun veya belirsiz ana hesap Colab'da yapılır. Zamanlanmış işler çakışmaz. Ücretli kaynak satın alınmaz.
+
+Tüm ölçüm sırasında yerel /content diski kullanılır; kalıcı Drive kopyası yalnız birim çalışması bittikten veya başarısız olduktan sonra yapılır ve özetlerle doğrulanır. Arşivin partial.json yazımları ve P-Spike latest.pt checkpoint yazımları sonraki epoch sürelerine yansıyabilir. Farklı ara kayıt ve kalibrasyon giderleri raporda ayrı açıklanır; D09 birincil denetimi önceki D06 hız tablosundan ayrıdır.

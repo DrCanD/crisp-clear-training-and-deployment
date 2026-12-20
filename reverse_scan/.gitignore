@@ -1,0 +1,32 @@
+# Generated figures and local Lean builds
+FigureData/*.fig
+FigureData/*.png
+FigureData/*.pdf
+D44/.lake/
+D44/lake-manifest.json
+*.olean
+*.ilean
+
+# Private inputs, checkpoints and fresh experiments
+raw/
+Raw/
+/Models/
+/D43/Models/
+/Reference/src/reproduce/models/*
+!/Reference/src/reproduce/models/__init__.py
+!/Reference/src/reproduce/models/crisp.py
+!/Reference/src/reproduce/models/state_space.py
+development/
+PRIVATE/
+run_a100/
+run_d38/
+run_d39/
+*.pt
+*.npz
+*.npy
+*.h5
+*.h5.gz
+*.log
+*.zip
+*.tgz
+*.tar

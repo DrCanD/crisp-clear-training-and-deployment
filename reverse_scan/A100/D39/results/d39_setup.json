@@ -1,0 +1,76 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "cuda": "13.0",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "python": "3.13.18",
+  "precision": "FP32, TF32 off",
+  "seed": 51001,
+  "mask_seed": 51341,
+  "K": 8,
+  "groups": 36,
+  "warm": 3,
+  "lr": 0.0015,
+  "weight_decay": 0.0001,
+  "tolerance": 0.0001,
+  "sha256": {
+    "core.py": "174e83696843beb963612ba05552276aaab05c96884ec465d63a7d8a4127e2b8",
+    "crisp.py": "eb5597f8b9077d54c9545a834b0bef6eb69460cea593a2bb1630caaf2296ca95",
+    "d35.py": "59f31ff298643cc18b433de67638ccd656c897c199077c320ff140babcad449d",
+    "d39.py": "d35c25d0aeaab9daaa21217a2ed0d126b36a03114b5f5bacf204b08daa2a879d",
+    "data38.py": "2935909f8e837b99fb63ad283b48c15caf811795d2594d79e67c9452f2f0b599",
+    "kernels.py": "91b554ec721d4e6d0253ab4d634a043fb452cc54fba9ef08c9c6bd76793ff065",
+    "lif.py": "697ff45a99f4f94c39491b06d1d4d67755aaf3a6e446b9826af125233ae24d06",
+    "lif34.py": "f20e30b39c9c53de9e06e01d9bbb00f3d6a1443a981f4850c920b3d0198e6f86",
+    "run39.py": "bf0cfabf5c539f0c70d3414090651e8a9dced49a3c296b01664a5b1c563884a5",
+    "shared.py": "27095b5ee035069f45f206b3e6b72c44f1a878bee98fa520076295bdce444752",
+    "train.py": "8e329ea00395d78a159f91ba7c1c8c21629143eb6aa5cac9e4c9cd8f68b3f2d8",
+    "data/shd.npz": "2af293a04a9d468c0d2b58875d95777694740bc53f75b88171e809f0f8fe83c2",
+    "data/activity1600.npz": "d4880f7ad07a7309b9ccfc9bc75634cf05632d1bc9840ddc3c47a34ebd4987b1"
+  },
+  "spec": {
+    "shd": [
+      100,
+      128,
+      256,
+      4
+    ],
+    "activity": [
+      1600,
+      8,
+      64,
+      2
+    ]
+  },
+  "arms": [
+    [
+      "one",
+      "eager"
+    ],
+    [
+      "one",
+      "graph"
+    ],
+    [
+      "two",
+      "eager"
+    ],
+    [
+      "two",
+      "graph"
+    ],
+    [
+      "fft",
+      "eager"
+    ],
+    [
+      "fft",
+      "graph"
+    ]
+  ],
+  "optimizer": "fused capturable AdamW",
+  "reference": "core.loss remat C=T, same mask, clipping and optimizer",
+  "gradient": "gradient_rel uses actual clipped gradients. raw_gradient_rel separately checks the uncaptured rule before clipping.",
+  "check": "Independent initial checks and per-update comparisons. delta_rel is diagnostic.",
+  "clock": "One synchronized CUDA event pair per update. Excludes restore, warmup, capture and checks."
+}

@@ -1,0 +1,99 @@
+{
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "seeds": [
+  51001,
+  51002,
+  51003,
+  51004,
+  51005
+ ],
+ "K": [
+  1,
+  2,
+  4,
+  8
+ ],
+ "extra_timing_only": [
+  16
+ ],
+ "epochs": 24,
+ "B": 128,
+ "T": 100,
+ "H": 256,
+ "C": 25,
+ "L": 4,
+ "complete": true,
+ "runs": 20,
+ "summary": [
+  {
+   "K": 1,
+   "n": 5,
+   "parameters": 387132,
+   "test_pct_mean": 82.24381625441696,
+   "test_pct_sd": 1.862732586922225,
+   "test_pct_median": 81.75795053003533,
+   "strict_pct_mean": 78.69565217391305,
+   "strict_pct_sd": 2.3649111654385413,
+   "strict_pct_median": 77.93478260869566,
+   "update_ms_mean": 5.032182872637935,
+   "update_ms_sd": 0.012634678744340109,
+   "update_ms_median": 5.024922472992163,
+   "extra_MiB_mean": 228.0419921875,
+   "extra_MiB_sd": 0.0,
+   "extra_MiB_median": 228.0419921875
+  },
+  {
+   "K": 2,
+   "n": 5,
+   "parameters": 389180,
+   "test_pct_mean": 86.25441696113073,
+   "test_pct_sd": 0.6951628911752553,
+   "test_pct_median": 86.43992932862191,
+   "strict_pct_mean": 83.54347826086956,
+   "strict_pct_sd": 0.886719384326655,
+   "strict_pct_median": 83.8586956521739,
+   "update_ms_mean": 5.057799951646521,
+   "update_ms_sd": 0.010816911958548347,
+   "update_ms_median": 5.051965065043548,
+   "extra_MiB_mean": 230.0419921875,
+   "extra_MiB_sd": 0.0,
+   "extra_MiB_median": 230.0419921875
+  },
+  {
+   "K": 4,
+   "n": 5,
+   "parameters": 393276,
+   "test_pct_mean": 88.69257950530036,
+   "test_pct_sd": 1.074239090725735,
+   "test_pct_median": 88.69257950530036,
+   "strict_pct_mean": 86.40217391304348,
+   "strict_pct_sd": 1.320886989323205,
+   "strict_pct_median": 86.41304347826087,
+   "update_ms_mean": 5.127216104049792,
+   "update_ms_sd": 0.012895572946065473,
+   "update_ms_median": 5.12710546214005,
+   "extra_MiB_mean": 234.0419921875,
+   "extra_MiB_sd": 0.0,
+   "extra_MiB_median": 234.0419921875
+  },
+  {
+   "K": 8,
+   "n": 5,
+   "parameters": 401468,
+   "test_pct_mean": 89.01060070671377,
+   "test_pct_sd": 1.571408027996105,
+   "test_pct_median": 89.31095406360424,
+   "strict_pct_mean": 86.75,
+   "strict_pct_sd": 1.9517605110841851,
+   "strict_pct_median": 87.1195652173913,
+   "update_ms_mean": 5.35206002750616,
+   "update_ms_sd": 0.014463373349259859,
+   "update_ms_median": 5.349516514731551,
+   "extra_MiB_mean": 242.0419921875,
+   "extra_MiB_sd": 0.0,
+   "extra_MiB_median": 242.0419921875
+  }
+ ]
+}

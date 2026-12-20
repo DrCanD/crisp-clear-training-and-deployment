@@ -1,0 +1,52 @@
+{
+  "dataset": "SHD official test",
+  "source_sha256": "47d8621a092cb483bea9448a93c0a3375a6726d370045090c2f7a77f70f95df3",
+  "rows": "0..31 inclusive",
+  "zip_sha256": "bd75d97cd8620360ed77f9ea8c934768aaeec5e017c61e6155076f70d4111bdf",
+  "checkpoint": "models/shd_51001.pt",
+  "checkpoint_sha256": "169a18e7170667f26bb46e4ceaede9076a0661bbea7edf971a86f3023cc37252",
+  "model_arm": "one",
+  "protocol_sha256": "6f0510879c3f31c3a4fe8cb36ca40d38868ded4ee0bb5e461b39b76993b955f0",
+  "python": "3.12.3",
+  "torch": "2.7.1+cu118",
+  "numpy": "2.4.4",
+  "h5py_extraction": "3.11.0",
+  "records": 32,
+  "events": 266295,
+  "steps": 86294,
+  "per_record_steps": {
+    "min": 1164.0,
+    "q25": 2084.0,
+    "median": 2840.0,
+    "q75": 3279.5,
+    "max": 3779.0
+  },
+  "nominal_unit_sec": 0.010927734375,
+  "observed_gaps": 86262,
+  "original_gaps_sec": {
+    "min": 3.0517578125e-05,
+    "q25": 0.0001220703125,
+    "median": 0.0001220703125,
+    "q75": 0.000244140625,
+    "max": 0.02294921875
+  },
+  "steps_with_terminal_hold": {
+    "min": 0.0027926720285969616,
+    "q25": 0.011170688114387846,
+    "median": 0.011170688114387846,
+    "q75": 0.022341376228775692,
+    "max": 2.1000893655049153
+  },
+  "C": 25,
+  "blocks_per_bank_per_grid": 3466,
+  "variable_vs_mean_rate_rel_l2": {
+    "min": 0.8388845534316639,
+    "q25": 1.3298917884761603,
+    "median": 1.6224181124141461,
+    "q75": 2.398294551506691,
+    "max": 4.850448594824174
+  },
+  "forward_abs_max": 2.0534685063466895e-12,
+  "gradient_relative_max": 1.1081942789469518e-13,
+  "gradient_absolute_max": 5.968558980384842e-13
+}

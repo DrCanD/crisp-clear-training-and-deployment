@@ -1,0 +1,52 @@
+{
+  "activity1600.npz": {
+    "fields": {
+      "train_x": [
+        [
+          40,
+          1600,
+          21
+        ],
+        "float32"
+      ],
+      "train_y": [
+        [
+          40
+        ],
+        "int64"
+      ]
+    },
+    "npy_sha256": {
+      "train_x.npy": "65198ae0b6eee63cdaef7983ca04a28f6c2bc3dd0fd6109d339b2ab3224cc4c9",
+      "train_y.npy": "fb79f422880e7116d2585f1f4d1fa017549c67afc28d3568d50883de6bf173f0"
+    },
+    "sha256": "d4880f7ad07a7309b9ccfc9bc75634cf05632d1bc9840ddc3c47a34ebd4987b1",
+    "size": 3724475,
+    "source_sha256": "ae92fe987e783eefabd8abc873597d71e1d71128f9bfa9e3b75d481587d0d8f3"
+  },
+  "shd.npz": {
+    "fields": {
+      "train_x": [
+        [
+          7340,
+          100,
+          700
+        ],
+        "uint8"
+      ],
+      "train_y": [
+        [
+          7340
+        ],
+        "int64"
+      ]
+    },
+    "npy_sha256": {
+      "train_x.npy": "bedad55067cc829ea6f5fd5cfc2d243b00c4ff9674218e62187b409b2feed17d",
+      "train_y.npy": "353f2336fd37877a10936253b90191d0f3c4d9f44de583fac78b78e25cde041e"
+    },
+    "sha256": "2af293a04a9d468c0d2b58875d95777694740bc53f75b88171e809f0f8fe83c2",
+    "size": 26437618,
+    "source_sha256": "1e93ff5f61fe6d59c91a081d30f113c2f96751224931fd690800bd970a09b9fa"
+  }
+}

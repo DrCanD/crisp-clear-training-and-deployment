@@ -1,0 +1,8 @@
+{
+ "train": 1864,
+ "train_test_shared": 0,
+ "valid": 256,
+ "valid_test_shared": 0,
+ "test": 498,
+ "train_valid_shared": 0
+}

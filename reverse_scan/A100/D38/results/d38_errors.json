@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "case": "('shd', 1, 'fft', 100, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 1, 'fft', 1600, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 4, 'fft', 100, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 4, 'fft', 1600, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 8, 'remat', 25, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 8, 'fft', 100, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 8, 'remat', 400, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 8, 'fft', 1600, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 16, 'remat', 25, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 16, 'fft', 100, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 16, 'remat', 100, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 16, 'fft', 1600, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 32, 'remat', 25, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 32, 'fft', 100, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 32, 'remat', 100, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 32, 'fft', 1600, 'memory')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 4, 'remat', 100, 'speed')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 4, 'remat', 1600, 'speed')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 8, 'remat', 1600, 'speed')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 16, 'remat', 1600, 'speed')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('shd', 32, 'remat', 100, 'speed')",
+      "status": "allocator_oom"
+    },
+    {
+      "case": "('activity', 32, 'remat', 400, 'speed')",
+      "status": "allocator_oom"
+    }
+  ]
+}

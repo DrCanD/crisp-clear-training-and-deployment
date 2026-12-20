@@ -1,0 +1,40 @@
+{
+  "lean": "4.19.0",
+  "warnings_as_errors": true,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "file": "SingleScan.lean",
+  "sha256": "31f8ca16d3685048746ff85be2ec1ce6f01191c428875d837af3a7448f7c185a",
+  "exit_status": 0,
+  "theorems": {
+    "ClearScan.forward_value": [],
+    "ClearScan.input_count": [],
+    "ClearScan.carry_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ClearScan.one_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ClearScan.block_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ClearScan.clear_unit_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ClearScan.affine": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ClearScan.two_blocks": [
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "jax": "0.11.0",
+  "optax": "0.2.9",
+  "backend": "tpu",
+  "device_kind": "TPU v5 lite",
+  "single_device": true
+}
