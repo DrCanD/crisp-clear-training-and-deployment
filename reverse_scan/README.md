@@ -2,6 +2,10 @@
 
 **Research release v3.5 · 20 December 2026**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461882.svg)](https://doi.org/10.5281/zenodo.25461882) · [Citation file](CITATION.cff) · [Archived GitHub release](https://github.com/DrCanD/crisp-clear-training-and-deployment/releases/tag/reverse-scan-v3.5)
+
+To cite the software and source data, use Dikmen, İ. C. (2026). *Exact gradients for linear filter banks in one reverse scan* (Version 3.5). Zenodo. [10.5281/zenodo.25461882](https://doi.org/10.5281/zenodo.25461882).
+
 This directory accompanies the linear filter training study by İsmail Can Dikmen.
 It includes the derivations checked in Lean, the programs used to measure training,
 the numerical tables and six MATLAB plotting functions.

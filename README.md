@@ -2,11 +2,11 @@
 
 This repository contains the CRISP and CLEAR implementation and the numerical evidence for **Bridging mean-field training and sampled inference in spiking networks**.
 
-**[Exact gradients for linear filter banks in one reverse scan](reverse_scan/README.md)** accompanies the *Neural Networks* manuscript. The [v3.5 research files](reverse_scan/) include the single-scan implementation, Lean sources, timing and memory measurements, and the MATLAB programs for all six figures. To check the recorded results with Python and NumPy, start with `python -B reverse_scan/check.py`. The Zenodo record below predates this study.
+**[Exact gradients for linear filter banks in one reverse scan](reverse_scan/README.md)** accompanies the *Neural Networks* manuscript. The [v3.5 research files](reverse_scan/) include the single-scan implementation, Lean sources, timing and memory measurements, and the MATLAB programs for all six figures. To check the recorded results with Python and NumPy, start with `python -B reverse_scan/check.py`. Cite the [v3.5 software and data archive on Zenodo](https://doi.org/10.5281/zenodo.25461882) ([citation file](reverse_scan/CITATION.cff)).
 
 **Training changes where spike sampling disrupts decisions.** The [sampling-site analysis](sampling_sites/README.md) provides paired results, checks for nine experiments and sources for the five main and six supplementary figures. Run `python sampling_sites/analyze.py` with NumPy and pandas from a source checkout. The historical Zenodo records predate this extension.
 
-**CRISP and CLEAR archive:** [10.5281/zenodo.23239552](https://doi.org/10.5281/zenodo.23239552)
+**Earlier CRISP and CLEAR software** · [Version 2.0.0](https://doi.org/10.5281/zenodo.24469694) · [All versions](https://doi.org/10.5281/zenodo.23239552)
 
 
 CRISP means *continuous-time reset-free independent-sampling perceptron*. CLEAR means *closed-form local eligibility and adjoint rule*. The experiments connect mean-field training to sampled inference, statistical decisions, and measured FPGA decision cost. They also compare training rules, sampling locations, time-step transfer, local learning, and runtime implementations.

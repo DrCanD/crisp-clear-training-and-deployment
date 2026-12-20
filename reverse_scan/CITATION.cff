@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this software release and the original sources of any input data."
+type: software
+doi: "10.5281/zenodo.25461882"
+title: "Exact gradients for linear filter banks in one reverse scan"
+authors:
+  - family-names: "Dikmen"
+    given-names: "İsmail Can"
+    affiliation: "İstinye University"
+version: "3.5"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/DrCanD/crisp-clear-training-and-deployment"
+url: "https://github.com/DrCanD/crisp-clear-training-and-deployment/tree/reverse-scan-v3.5"
+abstract: >-
+  Research software and numerical results for the study of exact gradients through banks of independent linear filters. A single reverse scan computes derivatives without storing or reconstructing the history of intermediate filter states. This release contains the implementations, numerical checks, measured training time and memory tables, Lean proof sources and MATLAB scripts for six figures. Three CPU checks reproduce selected results from the supplied tables. The release excludes input recordings, trained weights and device logs. Original software is licensed under MIT and the author's generated numerical tables under CC BY 4.0.
+keywords:
+  - "linear filters"
+  - "reverse-mode differentiation"
+  - "memory-efficient training"
+  - "reproducibility"
+  - "Lean 4"
+  - "CLEAR"
